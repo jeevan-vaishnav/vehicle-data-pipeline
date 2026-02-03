@@ -1,0 +1,11 @@
+model_id,model_name,slug,category,badge,tagline,description,image
+alto,ALTO K10,alto-k10,htachback,Entry Level Champion,,some first,alto.png
+brezza,BREZZA,brezza,suv/muv,Compact SUV,,some second,brezza.png
+celerio,CELERIO,celerio,htachback,City Smart,,some third,celerio.png
+dzire,DZIRE,dzire,sedan,Popular,,some fourth,dzire.png
+eeco,EECO,eeco,van,Utility Champion,,some five,eeco.png
+ertiga,ERTIGA,ertiga,suv/muv,Family Favorite,,some six,ertiga.png
+s-presso,S-PRESSO,s-presso,htachback,Mini SUV Style,,some seven,s-presso.png
+swift,SWIFT,swift,htachback,Best Seller,,some eight,swift.png
+victoris,VICTORIS,victoris,suv/muv,Premium,,some nine,victoris.png
+wagonr,WAGON R,wagon-r,htachback,India's Favorite,,some ten,wagonr.png
