@@ -1,0 +1,5685 @@
+[
+  {
+    "model_id": "alto",
+    "model_name": "ALTO K10",
+    "slug": "alto-k10",
+    "category": "htachback",
+    "badge": "Entry Level Champion",
+    "tagline": "Khaali Laddooo",
+    "description": "India\\'s favorite entry-level car, the Alto K10 offers exceptional fuel efficiency and low cost of ownership in a practical package.",
+    "image": "alto.png",
+    "specs": {
+      "model_id": "alto",
+      "engine": "998 cc",
+      "maxPower": "49 kW @ 5500 RPM",
+      "mileage": "24.39 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AMT",
+      "seatingCapacity": "5"
+    },
+    "variants": [
+      {
+        "variant_id": "ATA4HV100",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 VXI 1L AGS",
+        "type": "(M)",
+        "exShowroomPrice": 494899.84,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATA4HV200",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 VXI+ 1L AGS",
+        "type": "(M)",
+        "exShowroomPrice": 544899.98,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATR4HL100",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 LXI 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 399900.4,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATR4HS100",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 STD 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 369900.08,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATR4HV100",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 VXI 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 449900.54,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATR4HV200",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 VXI+ 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 499899.5,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATRCHL100",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 LXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 481899.78,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ATRCHV100",
+        "model_id": "alto",
+        "variant_name": "MARUTI ALTO K10 VXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 531899.92,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA8",
+            "color_name": "PREMIUM EARTH GOLD",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "brezza",
+    "model_name": "BREZZA",
+    "slug": "brezza",
+    "category": "suv/muv",
+    "badge": "Compact SUV",
+    "tagline": "India's Favourite SUV",
+    "description": "The Brezza is the complete family car, offering spacious 7-seater comfort with exceptional fuel efficiency and versatility.",
+    "image": "brezza.png",
+    "specs": {
+      "model_id": "brezza",
+      "engine": "1462 cc",
+      "maxPower": "74 kW/100.6 PS @6000 RPM",
+      "mileage": "19.89 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AT",
+      "seatingCapacity": "7"
+    },
+    "variants": [
+      {
+        "variant_id": "VZA4FZ100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1190299.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZA4FZ200",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI+ 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1301300,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZR4FZ100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1055300.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZR4FZ200",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI+ 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1166299.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZRCFZ100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA ZXI CNG 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1146300.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZA4FV100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID VXI 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1059899.49,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZK",
+            "color_name": "PEARL BRAVE KHAKI",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZA4FZ100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1174899.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZA4FZ200",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI+ 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1285900,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZR4FZ100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1039900.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZR4FZ200",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA SMART HYBRID ZXI+ 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1150899.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZR4GL100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA LXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 825900.18,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZR4GV100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA VXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 925899.89,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZK",
+            "color_name": "PEARL BRAVE KHAKI",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZRCFL100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA LXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 916900.18,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZRCFV100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA VXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1016899.89,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZK",
+            "color_name": "PEARL BRAVE KHAKI",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VZRCFZ100",
+        "model_id": "brezza",
+        "variant_name": "MARUTI BREZZA ZXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1130900.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBS",
+            "color_name": "EXUBERANT BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "ERU",
+            "color_name": "BRAVE KHAKI + ARCTIC WHITE",
+            "category": "Dual-Tone"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "celerio",
+    "model_name": "CELERIO",
+    "slug": "celerio",
+    "category": "htachback",
+    "badge": "City Smart",
+    "tagline": "Drive Like Never Before",
+    "description": "The all-new Celerio sets new standards in fuel efficiency with its next-gen K-Series engine, while offering premium features in a stylish design.",
+    "image": "celerio.png",
+    "specs": {
+      "model_id": "celerio",
+      "engine": "998 cc",
+      "maxPower": "49 kW @ 5500 RPM",
+      "mileage": "26.68 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AMT",
+      "seatingCapacity": "5"
+    },
+    "variants": [
+      {
+        "variant_id": "CLA4DV100",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO VXI 1L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 560900.02,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLA4DZ100",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO ZXI 1L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 615899.82,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLA4DZ200",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO ZXI+ 1L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 672899.72,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLR4DL100",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO LXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 469899.6,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLR4DV100",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO VXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 515899.54,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLR4DZ100",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO ZXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 570900.52,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLR4DZ200",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO ZXI+ 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 627900.42,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "CLRCDV100",
+        "model_id": "celerio",
+        "variant_name": "MARUTI CELERIO VXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 597900.1,
+        "availableColors": [
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTL",
+            "color_name": "CAFFEINE BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAJ",
+            "color_name": "SPEEDY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "dzire",
+    "model_name": "DZIRE",
+    "slug": "dzire",
+    "category": "sedan",
+    "badge": "Popular",
+    "tagline": "Born Elegant. Built Tough.",
+    "description": "The Dzire is India\\'s most loved compact sedan, offering the perfect blend of elegance, comfort, and practicality for families.",
+    "image": "dzire.png",
+    "specs": {
+      "model_id": "dzire",
+      "engine": "1197 cc",
+      "maxPower": "66 kW @ 6000 RPM",
+      "mileage": "22.41 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AMT",
+      "seatingCapacity": "5"
+    },
+    "variants": [
+      {
+        "variant_id": "DEA4AV100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE VXI 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 762099.54,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DEA4AZ100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE ZXI 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 862699.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DEA4AZ200",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE ZXI+ 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 931300.08,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DER4AL100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE LXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 625600.25,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DER4AV100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE VXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 717100.24,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DER4AZ100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE ZXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 817700.3,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DER4AZ200",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE ZXI+ 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 886299.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DERCAV100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE VXI CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 803099.82,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "DERCAZ100",
+        "model_id": "dzire",
+        "variant_name": "MARUTI DZIRE ZXI CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 903699.88,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCE",
+            "color_name": "ALLURING BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "eeco",
+    "model_name": "EECO",
+    "slug": "eeco",
+    "category": "van",
+    "badge": "Utility Champion",
+    "tagline": "More Power. More Space.",
+    "description": "The Eeco is the ultimate utility vehicle, offering unmatched cargo and passenger space with reliable performance for business and family needs.",
+    "image": "eeco.png",
+    "specs": {
+      "model_id": "eeco",
+      "engine": "1196 cc",
+      "maxPower": "59 kW @ 6000 RPM",
+      "mileage": "19.71 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual",
+      "seatingCapacity": "7"
+    },
+    "variants": [
+      {
+        "variant_id": "VRMPIA100",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO AMBULANCE SHELL 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 637100.01,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRMPIA200",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO AMBULANCE 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 801499.97,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRRCIAS00",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO 5 STR AC CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 635799.65,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA4",
+            "color_name": "BRISK BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRRPIAF00",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO 5 STR AC 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 553800.27,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA4",
+            "color_name": "BRISK BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRRPIHF00",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO 5 STR STD 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 520899.51,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA4",
+            "color_name": "BRISK BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRRPIHS00",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO 6 STR STD 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 547399.95,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZNZ",
+            "color_name": "GLISTENING GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WA4",
+            "color_name": "BRISK BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRXCIA200",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO CARGO AC CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 660500.59,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRXCIH200",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO CARGO CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 620799.49,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "VRXPIH200",
+        "model_id": "eeco",
+        "variant_name": "MARUTI EECO CARGO 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 538800.11,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "ertiga",
+    "model_name": "ERTIGA",
+    "slug": "ertiga",
+    "category": "suv/muv",
+    "badge": "Family Favorite",
+    "tagline": "India's Favourite MPV",
+    "description": "The Ertiga is the complete family car, offering spacious 7-seater comfort with exceptional fuel efficiency and versatility.",
+    "image": "ertiga.png",
+    "specs": {
+      "model_id": "ertiga",
+      "engine": "1462 cc",
+      "maxPower": "75.8 kW @ 6000 RPM",
+      "mileage": "20.51 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AT",
+      "seatingCapacity": "7"
+    },
+    "variants": [
+      {
+        "variant_id": "ERA4IV100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID VXI 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1120299.64,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERA4IZ100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID ZXI 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1226499.44,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERA4IZ200",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID ZXI+ 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1294099.84,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERR4IL100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID LXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 879999.44,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERR4IV100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID VXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 985300.44,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERR4IZ100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID ZXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1091500.24,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERR4IZ200",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA SMART HYBRID ZXI+ 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1159100.64,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERRCIV100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA VXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1076300.44,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ERRCIZ100",
+        "model_id": "ertiga",
+        "variant_name": "MARUTI ERTIGA ZXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1182500.24,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYY",
+            "color_name": "AUBURN RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYA",
+            "color_name": "PRIME OXFORD BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZQK",
+            "color_name": "PEARL DIGNITY BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "s-presso",
+    "model_name": "S-PRESSO",
+    "slug": "s-presso",
+    "category": "htachback",
+    "badge": "Mini SUV Style",
+    "tagline": "Made for More",
+    "description": "The S-Presso brings bold SUV-inspired design in a compact hatchback package. With its tall-boy stance and aggressive styling, it stands out on every road.",
+    "image": "s-presso.png",
+    "specs": {
+      "model_id": "s-presso",
+      "engine": "998 cc",
+      "maxPower": "49 kW @ 5500 RPM",
+      "mileage": "25.30 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AMT",
+      "seatingCapacity": "5"
+    },
+    "variants": [
+      {
+        "variant_id": "SPA4HV100",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO VXI 1L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 474900.02,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPA4HV200",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO VXI+ 1L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 524900.16,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPR4HL100",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO LXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 379900.58,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPR4HS100",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO STD 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 349900.26,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPR4HV100",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO VXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 429899.54,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPR4HV200",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO VXI+ 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 479899.68,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPRCHL100",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO LXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 461899.96,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SPRCHV100",
+        "model_id": "s-presso",
+        "variant_name": "MARUTI S-PRESSO VXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 511900.1,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z4Q",
+            "color_name": "FIRE RED",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "ZZT",
+            "color_name": "SOLID SIZZLE ORANGE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZTN",
+            "color_name": "GRANITE GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZS",
+            "color_name": "PEARL STARRY BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "swift",
+    "model_name": "SWIFT",
+    "slug": "swift",
+    "category": "htachback",
+    "badge": "Best Seller",
+    "tagline": "Born Swift. Built Bold.",
+    "description": "The iconic Swift combines sporty design with exceptional performance. With its dynamic styling and peppy engine, every drive becomes an adventure.",
+    "image": "swift.png",
+    "specs": {
+      "model_id": "swift",
+      "engine": "1197 cc",
+      "maxPower": "66 kW @ 6000 RPM",
+      "mileage": "22.56 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AMT",
+      "seatingCapacity": "5"
+    },
+    "variants": [
+      {
+        "variant_id": "SIA4AV100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT VXI 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 703899.5,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIA4AV200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT VXI (O) 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 729899.62,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIA4AZ100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 797899.48,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIA4AZ200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI+ 1.2L ISS AGS",
+        "type": "(D)",
+        "exShowroomPrice": 879900.04,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5G",
+            "color_name": "WHITE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FR4",
+            "color_name": "LUSTER BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIA4AZ200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI+ 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 864899.88,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5G",
+            "color_name": "WHITE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FR4",
+            "color_name": "LUSTER BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIR4AL100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT LXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 578899.74,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIR4AV100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT VXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 658900.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIR4AV200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT VXI (O) 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 684900.32,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIR4AZ100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 752900.18,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIR4AZ200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI+ 1.2L ISS 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 834899.56,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5G",
+            "color_name": "WHITE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FR4",
+            "color_name": "LUSTER BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIR4AZ200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI+ 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 819900.58,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5G",
+            "color_name": "WHITE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FR4",
+            "color_name": "LUSTER BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIRCAV100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT VXI CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 744899.78,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIRCAV200",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT VXI (O) CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 770899.9,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "SIRCAZ100",
+        "model_id": "swift",
+        "variant_name": "MARUTI SWIFT ZXI CNG 1.2L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 838899.76,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB4",
+            "color_name": "LUSTER BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB5",
+            "color_name": "NOVEL ORANGE",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "victoris",
+    "model_name": "VICTORIS",
+    "slug": "victoris",
+    "category": "suv/muv",
+    "badge": "Premium",
+    "tagline": "India's Favourite MPV",
+    "description": "The Victoris is the complete family car, offering spacious 7-seater comfort with exceptional fuel efficiency and versatility.",
+    "image": "victoris.png",
+    "specs": {
+      "model_id": "victoris",
+      "engine": "1462 cc",
+      "maxPower": "75.8 kW @ 6000 RPM",
+      "mileage": "20.51 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AT",
+      "seatingCapacity": "7"
+    },
+    "variants": [
+      {
+        "variant_id": "ECA4AZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1528300.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4AZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1734300.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4AZW00",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ 4WD 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1879299.8,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4BZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI(O) 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1579299.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4BZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1792299.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4BZW00",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) 4WD 1.5L 6AT",
+        "type": "(D)",
+        "exShowroomPrice": 1937300.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHAZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI STRONG HYBRID 1.5L ECVT",
+        "type": "(D)",
+        "exShowroomPrice": 1795299.8,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHAZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ STRONG HYBRID 1.5L ECVT",
+        "type": "(D)",
+        "exShowroomPrice": 1962300.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHBZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI(O) STRONG HYBRID 1.5L ECVT",
+        "type": "(D)",
+        "exShowroomPrice": 1854300,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHBZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) STRONG HYBRID 1.5L ECVT",
+        "type": "(D)",
+        "exShowroomPrice": 1998900.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4AZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1372299.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4AZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1539300,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4BZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI(O) 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1423300.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4BZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1597300.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECRCAZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI CNG 1.5L 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 1472300.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4AV100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS VXI 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1335899.69,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCH",
+            "color_name": "ETERNAL BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4AZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1512900.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4AZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1718900.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4AZW00",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ 4WD 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1863899.8,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4BZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI(O) 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1563899.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4BZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1776899.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECA4BZW00",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) 4WD 1.5L 6AT",
+        "type": "(M)",
+        "exShowroomPrice": 1921900.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHAV100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS VXI STRONG HYBRID 1.5L ECVT",
+        "type": "(M)",
+        "exShowroomPrice": 1637900.69,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCH",
+            "color_name": "ETERNAL BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHAZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI STRONG HYBRID 1.5L ECVT",
+        "type": "(M)",
+        "exShowroomPrice": 1779899.8,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHAZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ STRONG HYBRID 1.5L ECVT",
+        "type": "(M)",
+        "exShowroomPrice": 1946900.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHBZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI(O) STRONG HYBRID 1.5L ECVT",
+        "type": "(M)",
+        "exShowroomPrice": 1838900,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECAHBZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) STRONG HYBRID 1.5L ECVT",
+        "type": "(M)",
+        "exShowroomPrice": 1998900.4,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4AL100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS LXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1049900.18,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4AV100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS VXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1179900.49,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCH",
+            "color_name": "ETERNAL BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4AZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1356899.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4AZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+ 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1523900,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4BZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI(O) 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1407900.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECR4BZ200",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI+(O) 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1581900.6,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECRCAL100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS LXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1149899.38,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECRCAV100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS VXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1279899.69,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WAA",
+            "color_name": "METALLIC SIZZLING RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCH",
+            "color_name": "ETERNAL BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "ECRCAZ100",
+        "model_id": "victoris",
+        "variant_name": "MARUTI VICTORIS ZXI CNG 1.5L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 1456900.2,
+        "availableColors": [
+          {
+            "color_code": "ZHJ",
+            "color_name": "PEARL ARCTIC WHITE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WBE",
+            "color_name": "SPLENDID SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WCK",
+            "color_name": "MYSTIC GREEN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "E5R",
+            "color_name": "SIZZLING RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "E85",
+            "color_name": "SPLENDID SILVER + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FP8",
+            "color_name": "ETERNAL BLUE + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      }
+    ],
+    "features": []
+  },
+  {
+    "model_id": "wagonr",
+    "model_name": "WAGON R",
+    "slug": "wagon-r",
+    "category": "htachback",
+    "badge": "India's Favorite",
+    "tagline": "Big On Everything",
+    "description": "The WagonR offers class-leading interior space with its tall-boy design, perfect for families looking for practicality and comfort.",
+    "image": "wagonr.png",
+    "specs": {
+      "model_id": "wagonr",
+      "engine": "1197 cc",
+      "maxPower": "66 kW @ 6000 RPM",
+      "mileage": "25.19 km/l",
+      "fuelType": "Petrol / CNG",
+      "transmission": "Manual / AMT",
+      "seatingCapacity": "5"
+    },
+    "variants": [
+      {
+        "variant_id": "WAA4KZ200",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R ZXI+ 1.2L ISS AGS",
+        "type": "(D)",
+        "exShowroomPrice": 694900.45,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "FSB",
+            "color_name": "GALLANT RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FSC",
+            "color_name": "MAGMA GREY + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAR4KZ200",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R ZXI+ 1.2L ISS 5MT",
+        "type": "(D)",
+        "exShowroomPrice": 649899.97,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "FSB",
+            "color_name": "GALLANT RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FSC",
+            "color_name": "MAGMA GREY + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAA4KV100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R VXI 1L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 596900.27,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAA4KZ100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R ZXI 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 640900.11,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAA4KZ200",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R ZXI+ 1.2L ISS AGS",
+        "type": "(M)",
+        "exShowroomPrice": 683900.49,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "FSB",
+            "color_name": "GALLANT RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FSC",
+            "color_name": "MAGMA GREY + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAR4KL100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R LXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 498900.11,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAR4KV100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R VXI 1L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 551899.79,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAR4KZ100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R ZXI 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 595899.63,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "WAR4KZ200",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R ZXI+ 1.2L ISS 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 638900.01,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "FSB",
+            "color_name": "GALLANT RED + BLUISH BLACK",
+            "category": "Dual-Tone"
+          },
+          {
+            "color_code": "FSC",
+            "color_name": "MAGMA GREY + BLUISH BLACK",
+            "category": "Dual-Tone"
+          }
+        ]
+      },
+      {
+        "variant_id": "WARCKL100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R LXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 588899.89,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          }
+        ]
+      },
+      {
+        "variant_id": "WARCKV100",
+        "model_id": "wagonr",
+        "variant_name": "MARUTI WAGON R VXI CNG 1L 5MT",
+        "type": "(M)",
+        "exShowroomPrice": 641899.57,
+        "availableColors": [
+          {
+            "color_code": "26U",
+            "color_name": "SOLID WHITE",
+            "category": "Non-Metallic"
+          },
+          {
+            "color_code": "Z2S",
+            "color_name": "SILKY SILVER",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "Z7Q",
+            "color_name": "MAGMA GREY",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZYC",
+            "color_name": "PRIME GALLANT RED",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZF",
+            "color_name": "NUTMEG BROWN",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "ZZG",
+            "color_name": "POOLSIDE BLUE",
+            "category": "Metallic"
+          },
+          {
+            "color_code": "WB3",
+            "color_name": "BLUISH BLACK",
+            "category": "Metallic"
+          }
+        ]
+      }
+    ],
+    "features": []
+  }
+]

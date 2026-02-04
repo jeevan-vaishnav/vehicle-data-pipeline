@@ -1,1 +1,11 @@
 model_id,engine,maxPower,mileage,fuelType,transmission,seatingCapacity
+alto,998 cc,49 kW @ 5500 RPM,24.39 km/l,Petrol / CNG,Manual / AMT,5
+brezza,1462 cc,74 kW/100.6 PS @6000 RPM,19.89 km/l,Petrol / CNG,Manual / AT,7
+celerio,998 cc,49 kW @ 5500 RPM,26.68 km/l,Petrol / CNG,Manual / AMT,5
+dzire,1197 cc,66 kW @ 6000 RPM,22.41 km/l,Petrol / CNG,Manual / AMT,5
+eeco,1196 cc,59 kW @ 6000 RPM,19.71 km/l,Petrol / CNG,Manual,7
+ertiga,1462 cc,75.8 kW @ 6000 RPM,20.51 km/l,Petrol / CNG,Manual / AT,7
+s-presso,998 cc,49 kW @ 5500 RPM,25.30 km/l,Petrol / CNG,Manual / AMT,5
+swift,1197 cc,66 kW @ 6000 RPM,22.56 km/l,Petrol / CNG,Manual / AMT,5
+victoris,1462 cc,75.8 kW @ 6000 RPM,20.51 km/l,Petrol / CNG,Manual / AT,7
+wagonr,1197 cc,66 kW @ 6000 RPM,25.19 km/l,Petrol / CNG,Manual / AMT,5

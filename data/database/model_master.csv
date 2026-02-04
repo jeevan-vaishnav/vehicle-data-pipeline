@@ -1,11 +1,11 @@
 model_id,model_name,slug,category,badge,tagline,description,image
-alto,ALTO K10,alto-k10,htachback,Entry Level Champion,,some first,alto.png
-brezza,BREZZA,brezza,suv/muv,Compact SUV,,some second,brezza.png
-celerio,CELERIO,celerio,htachback,City Smart,,some third,celerio.png
-dzire,DZIRE,dzire,sedan,Popular,,some fourth,dzire.png
-eeco,EECO,eeco,van,Utility Champion,,some five,eeco.png
-ertiga,ERTIGA,ertiga,suv/muv,Family Favorite,,some six,ertiga.png
-s-presso,S-PRESSO,s-presso,htachback,Mini SUV Style,,some seven,s-presso.png
-swift,SWIFT,swift,htachback,Best Seller,,some eight,swift.png
-victoris,VICTORIS,victoris,suv/muv,Premium,,some nine,victoris.png
-wagonr,WAGON R,wagon-r,htachback,India's Favorite,,some ten,wagonr.png
+alto,ALTO K10,alto-k10,htachback,Entry Level Champion,Khaali Laddooo,"India\'s favorite entry-level car, the Alto K10 offers exceptional fuel efficiency and low cost of ownership in a practical package.",alto.png
+brezza,BREZZA,brezza,suv/muv,Compact SUV,India's Favourite SUV,"The Brezza is the complete family car, offering spacious 7-seater comfort with exceptional fuel efficiency and versatility.",brezza.png
+celerio,CELERIO,celerio,htachback,City Smart,Drive Like Never Before,"The all-new Celerio sets new standards in fuel efficiency with its next-gen K-Series engine, while offering premium features in a stylish design.",celerio.png
+dzire,DZIRE,dzire,sedan,Popular,Born Elegant. Built Tough.,"The Dzire is India\'s most loved compact sedan, offering the perfect blend of elegance, comfort, and practicality for families.",dzire.png
+eeco,EECO,eeco,van,Utility Champion,More Power. More Space.,"The Eeco is the ultimate utility vehicle, offering unmatched cargo and passenger space with reliable performance for business and family needs.",eeco.png
+ertiga,ERTIGA,ertiga,suv/muv,Family Favorite,India's Favourite MPV,"The Ertiga is the complete family car, offering spacious 7-seater comfort with exceptional fuel efficiency and versatility.",ertiga.png
+s-presso,S-PRESSO,s-presso,htachback,Mini SUV Style,Made for More,"The S-Presso brings bold SUV-inspired design in a compact hatchback package. With its tall-boy stance and aggressive styling, it stands out on every road.",s-presso.png
+swift,SWIFT,swift,htachback,Best Seller,Born Swift. Built Bold.,"The iconic Swift combines sporty design with exceptional performance. With its dynamic styling and peppy engine, every drive becomes an adventure.",swift.png
+victoris,VICTORIS,victoris,suv/muv,Premium,India's Favourite MPV,"The Victoris is the complete family car, offering spacious 7-seater comfort with exceptional fuel efficiency and versatility.",victoris.png
+wagonr,WAGON R,wagon-r,htachback,India's Favorite,Big On Everything,"The WagonR offers class-leading interior space with its tall-boy design, perfect for families looking for practicality and comfort.",wagonr.png

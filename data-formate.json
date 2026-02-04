@@ -1,0 +1,37 @@
+[
+    {
+        "model_id": null,
+        "name": "",
+        "category": "",
+        "slug": "",
+        "price_starts_at": "",
+        "image": null,
+        "badge": "",
+        "tagline": "",
+        "description": "",
+        "specs": {
+            "engine": "",
+            "maxPower": "",
+            "mileage": "",
+            "transmission": "",
+            "fuelType": "",
+            "seatingCapacity": null
+        },
+        "variants": [
+            {
+                "variant_id": null,
+                "variantName": "",
+                "exShowroomPrice": "",
+                "priceNumeric": null,
+                "availableColors": [
+                    {
+                        "color_code": null,
+                        "color_name": "",
+                        "category": ""
+                    }
+                ]
+            }
+        ],
+        "features": []
+    }
+]
